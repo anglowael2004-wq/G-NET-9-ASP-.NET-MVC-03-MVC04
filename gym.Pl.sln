@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gym.Pl", "gym.Pl\gym.Pl.csproj", "{5975EDB7-6083-4831-B9D9-B5EF9612BFBA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gym.bll", "gym.bll\gym.bll.csproj", "{2F2642AF-E0F4-4A78-919D-E37C61BFDF43}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gym.dal", "gym.dal\gym.dal.csproj", "{14C71789-0B3D-4601-9C8B-53D926F46F43}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5975EDB7-6083-4831-B9D9-B5EF9612BFBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5975EDB7-6083-4831-B9D9-B5EF9612BFBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5975EDB7-6083-4831-B9D9-B5EF9612BFBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5975EDB7-6083-4831-B9D9-B5EF9612BFBA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F2642AF-E0F4-4A78-919D-E37C61BFDF43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F2642AF-E0F4-4A78-919D-E37C61BFDF43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F2642AF-E0F4-4A78-919D-E37C61BFDF43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F2642AF-E0F4-4A78-919D-E37C61BFDF43}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14C71789-0B3D-4601-9C8B-53D926F46F43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14C71789-0B3D-4601-9C8B-53D926F46F43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14C71789-0B3D-4601-9C8B-53D926F46F43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14C71789-0B3D-4601-9C8B-53D926F46F43}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {55A513C8-505C-4FB3-B602-AA413D267355}
+	EndGlobalSection
+EndGlobal
